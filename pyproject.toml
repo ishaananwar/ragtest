@@ -1,0 +1,20 @@
+[project]
+name = "ragtest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-chroma>=0.2.5",
+    "langchain-community>=0.3.27",
+    "langchain-core>=0.3.74",
+    "langchain-ollama>=0.3.6",
+    "pypdf>=6.0.0",
+    "pytorch-triton-rocm>=3.2.0",
+    "torch>=2.6.0",
+]
+
+[tool.uv.sources]
+torch = { url = "https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.2/torch-2.6.0%2Brocm6.4.2.git76481f7c-cp312-cp312-linux_x86_64.whl" }
+pytorch-triton-rocm = { url = "https://repo.radeon.com/rocm/manylinux/rocm-rel-6.4.2/pytorch_triton_rocm-3.2.0%2Brocm6.4.2.git7e948ebf-cp312-cp312-linux_x86_64.whl" }
